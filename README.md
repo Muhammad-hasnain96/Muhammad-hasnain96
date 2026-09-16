@@ -1,8 +1,9 @@
 # Hi there, I'm Muhammad Hasnain 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-hasnain96/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel)](https://portfolio-ashy-five-n28pculc4m.vercel.app)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mh.hasnain.96@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923091816043)
 
 ---
 
@@ -10,6 +11,7 @@
 - 🎓 **BS Computer Science Graduate** passionate about IoT hardware interfacing, computer vision, and scalable software systems.
 - 🛠️ Currently developing a **Multi-Module Distributed IoT System** with ESP32 microcontrollers, environmental sensors, and ThingsBoard Cloud.
 - 💡 Experienced in **Computer Vision & AI** (Automatic License Plate Recognition, OpenCV, Facial Recognition) and modern web engineering (**Vue 3, TypeScript, Python/Flask**).
+- 📱 **Phone / WhatsApp:** [+92 309 1816043](https://wa.me/923091816043) | ✉️ **Email:** [mh.hasnain.96@gmail.com](mailto:mh.hasnain.96@gmail.com)
 - 🔭 Open for Software Engineering, Embedded Systems, and Computer Vision opportunities.
 
 ---
