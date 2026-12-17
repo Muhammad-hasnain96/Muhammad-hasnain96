@@ -10,7 +10,7 @@
 ### 🚀 About Me
 - 🎓 **BS Computer Science Graduate** passionate about IoT hardware interfacing, computer vision, and scalable software systems.
 - 🛠️ Currently developing a **Multi-Module Distributed IoT System** with ESP32 microcontrollers, environmental sensors, and ThingsBoard Cloud.
-- 💡 Experienced in **Computer Vision & AI** (Automatic License Plate Recognition, OpenCV, Facial Recognition) and modern web engineering (**Vue 3, TypeScript, Python/Flask**).
+- 💡 Experienced in **Computer Vision & AI** (Automatic License Plate Recognition, OpenCV, Facial Recognition) and modern web engineering (**React, Vue 3, TypeScript, Express.js, Python/Flask**).
 - 📱 **Phone / WhatsApp:** [+92 309 1816043](https://wa.me/923091816043) | ✉️ **Email:** [mh.hasnain.96@gmail.com](mailto:mh.hasnain.96@gmail.com)
 - 🔭 Open for Software Engineering, Embedded Systems, and Computer Vision opportunities.
 
@@ -37,8 +37,16 @@
       <br>JavaScript
     </td>
     <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="icon" width="48" height="48" />
+      <br>React
+    </td>
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="icon" width="48" height="48" />
       <br>Vue 3
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="icon" width="48" height="48" />
+      <br>Node / Express
     </td>
     <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="icon" width="48" height="48" />
@@ -87,6 +95,7 @@
 
 | Project | Tech Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **HyperTune Garage — Workshop & PPF Platform** | `React 19`, `TypeScript`, `Tailwind`, `Express`, `SQLite` | Full-stack automotive workshop & PPF studio platform with 28 vehicle brands, live appointment booking, and admin CRUD dashboard. | [Live App](https://hypertune-garage.vercel.app) \| [Code](https://github.com/Muhammad-hasnain96/hypertune-garage) |
 | **ESP32 Multi-Module Environmental System** | `C++`, `ESP32`, `PlatformIO`, `ThingsBoard` | 3-node distributed monitoring system tracking air quality (MQ-137, CCS811), water purity (TDS & Flow), and soil/light (BH1750). | [Code](https://github.com/Muhammad-hasnain96/ESP32-Multi-Module-Environmental-Monitoring-System) |
 | **My-Bakery E-Commerce Platform** | `Vue.js`, `Vercel`, `CSS3` | Modern, responsive online storefront with real-time UI interactions. | [Live App](https://my-bakery-sable.vercel.app) \| [Code](https://github.com/Muhammad-hasnain96/My-bakery) |
 | **Vehicle Detection & ALPR** | `Python`, `OpenCV`, `Machine Learning` | Computer vision pipeline for automatic vehicle detection and license plate recognition. | [Code](https://github.com/Muhammad-hasnain96/Vehicle_detection_alpnr) |
